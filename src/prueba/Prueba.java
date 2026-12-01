@@ -29,6 +29,10 @@ public class Prueba {
         this.nombre = nombre;
     }
     
+    public boolean isActivo() {
+        return activo;
+    }
+    
 	public static void main(String[] args) {
         System.out.println("Proyecto Semana Seis en adelante iniciado con éxito.");
    
