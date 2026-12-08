@@ -33,6 +33,10 @@ public class Prueba {
         return activo;
     }
     
+    public void setActivo(boolean activo) {
+        this.activo = activo;
+    }
+    
 	public static void main(String[] args) {
         System.out.println("Proyecto Semana Seis en adelante iniciado con éxito.");
    
